@@ -1,6 +1,6 @@
 {
   "name": "rolling-window-counter-ts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Counts events in a fixed-length sliding time window, dropping expired entries on record and read.",
   "type": "module",
   "main": "src/index.js",
